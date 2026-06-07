@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Tic Tac Toe</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="game-card">
+
+            <h1>🎮 Tic Tac Toe</h1>
+
+            <p class="subtitle">
+                Player vs Computer
+            </p>
+
+            <!-- Scoreboard -->
+
+            <div class="scoreboard">
+
+                <div class="score-box">
+                    <h3>You (X)</h3>
+                    <span id="playerScore">0</span>
+                </div>
+
+                <div class="score-box">
+                    <h3>Draws</h3>
+                    <span id="drawScore">0</span>
+                </div>
+
+                <div class="score-box">
+                    <h3>Computer (O)</h3>
+                    <span id="computerScore">0</span>
+                </div>
+
+            </div>
+
+            <!-- Status -->
+
+            <div id="status" class="status">
+                Your Turn (X)
+            </div>
+
+            <!-- Board -->
+
+            <div id="board" class="board">
+
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="buttons">
+
+                <button id="newGameBtn">
+                    New Game
+                </button>
+
+                <button id="resetBtn">
+                    Reset Score
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
